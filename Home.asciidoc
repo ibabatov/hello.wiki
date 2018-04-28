@@ -1,0 +1,15 @@
+= The *hello* project: baby steps in GitHub
+Ivan Babatov <ibabatov@example.com>
+v0.1.0, 2018-04-28
+:source-highlighter: rouge
+
+This is a simple page using http://asciidoc.org[AsciiDoc] syntax.
+
+== Introduction
+
+A paragraph followed by a simple list with square bullets.
+
+[square]
+* item 1
+* item 2
+
